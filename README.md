@@ -22,11 +22,11 @@ No installation, subscription, or account registration required.
 ## Download
 
 | Platform | Distribution |
-|---|---|
-| macOS | [Download DMG](../../releases/download/2.0.0/skyCairn-2.0.0.dmg) |
-| Windows | [Download ZIP](../../releases/download/2.0.0/skyCairn-2.0.0.zip) |
-| Android | [Download APK](../../releases/download/2.0.0/skyCairn-2.0.0.apk) |
-| Linux | [Download TAR.GZ](../../releases/download/2.0.0/skyCairn-2.0.0.tar.gz) |
+|:---|:---|
+| macOS | [Download DMG](../../releases/download/2.0.0/skyCairn-2.0.0-macos.dmg) |
+| Windows | [Download ZIP](../../releases/download/2.0.0/skyCairn-2.0.0-windows-x64.zip) |
+| Android | [Download APK](../../releases/download/2.0.0/skyCairn-2.0.0-android.apk) |
+| Linux | [Download TAR.GZ](../../releases/download/2.0.0/skyCairn-2.0.0-Linux-x64.tar.gz) |
 | iOS / iPadOS | Supported and tested on physical devices; not currently available for public distribution. |
 | Web | [Launch Web App](https://skyroute66.com/products/skycairn/) |
 

@@ -1,69 +1,101 @@
+
 # skyCairn
 
 ### Invoicing Made Simple.
 
-**Version 1.5.0 | A skyRoute66 Product**
+**Version 2.0.0 | A skyRoute66 Product**
 
-skyCairn is a native, cross-platform invoicing application designed for independent contractors, freelancers, consultants, creative professionals, and small businesses.
+skyCairn is a cross-platform invoicing application designed for independent contractors, freelancers, consultants, creative professionals, and small businesses.
 
-Developed in Swift, skyCairn runs on iPhone, iPad, and macOS through Mac Catalyst, providing a consistent invoicing experience across Apple platforms.
+Originally developed in Swift for Apple platforms, skyCairn has been completely reengineered using Flutter and Dart, delivering a consistent, adaptive invoicing experience across macOS, Windows, Linux, Android, iOS, iPadOS, and the web from a unified codebase.
 
-## Portfolio Page on skyRoute66.com
+## Portfolio Page
 
-For the full portfolio page, visit [https://skyroute66.com/porfolio/skycairn.html]
+For the full portfolio page, visit [skyRoute66.com](https://skyroute66.com/porfolio/skycairn.html).
+
+## Try skyCairn Online
+
+[**Launch skyCairn Web App**](https://skyroute66.com/products/skycairn/)
+
+No installation, subscription, or account registration required.
 
 ## Download
 
-[**Download skyCairn 1.5.0 Demo for macOS**](../../releases/download/1.5.0/skyCairn-1.5.0.dmg)
+| Platform | Distribution |
+|---|---|
+| macOS | [Download DMG](../../releases/download/2.0.0/skyCairn-2.0.0.dmg) |
+| Windows | [Download ZIP](../../releases/download/2.0.0/skyCairn-2.0.0.zip) |
+| Android | [Download APK](../../releases/download/2.0.0/skyCairn-2.0.0.apk) |
+| Linux | [Download TAR.GZ](../../releases/download/2.0.0/skyCairn-2.0.0.tar.gz) |
+| iOS / iPadOS | Supported and tested on physical devices; not currently available for public distribution. |
+| Web | [Launch Web App](https://skyroute66.com/products/skycairn/) |
 
-- Universal binary supporting Intel and Apple Silicon Macs.
-- Digitally signed with an Apple Developer ID certificate.
-- Notarized by Apple.
-- No subscription or account registration required.
+Previous versions are available in the [Releases](../../releases) section.
 
 ## Features
 
-- Native iPhone, iPad, and macOS interfaces.
+- Adaptive user interfaces for mobile, tablet, desktop, and web.
 - Two configurable professional invoice layouts.
+- Live PDF invoice preview.
 - Custom business logos, stationery, and watermarks.
 - International postal address formatting.
-- Japanese and Traditional Chinese character rendering.
+- Locale-aware currency and number formatting.
+- Unicode text rendering, including Japanese and Traditional Chinese.
 - Hourly, quantity-based, and flat-rate billing.
 - Support for discounts, credits, and merchandise returns.
 - Automatic subtotal and balance calculations.
 - Configurable payment terms with automatically calculated due dates.
 - Multiple payment instructions and remittance formats.
 - Custom invoice message stamps.
-- Native PDF preview, printing, saving, and sharing.
+- PDF generation, printing, saving, and sharing.
 - Persistent invoice configuration.
 
 ## Technical Highlights
 
-- Swift
-- UIKit
-- Mac Catalyst
-- PDFKit
-- Core Graphics PDF rendering
+- Flutter and Dart
+- Unified cross-platform codebase
+- Responsive and adaptive application layouts
+- Platform-specific application configuration
+- Programmatic PDF generation and rendering
 - JSON-driven invoice layout specifications
-- International address formatting
-- Unicode text rendering
-- iCloud document integration
-- UserDefaults persistence
-- Swift Package Manager
-- Conditional compilation for private and public builds
-- Reusable custom Swift utilities
-- Universal macOS distribution
+- International address and currency formatting
+- Unicode typography with Noto Sans
+- Real-time input validation and keyboard focus management
+- Persistent application state
+- Reusable Dart extensions and utilities
+- Cross-platform release packaging and distribution
 
 ## Installation
 
-1. Download the DMG file from the Releases section.
-2. Open the downloaded disk image.
-3. Drag skyCairn into the Applications folder.
-4. Launch skyCairn from Applications.
+### macOS
+
+1. Download and open the DMG file.
+2. Drag skyCairn into the Applications folder.
+3. Launch skyCairn from Applications.
+
+### Windows
+
+1. Download and extract the ZIP archive.
+2. Launch the skyCairn executable from the extracted folder.
+
+### Android
+
+1. Download the APK file.
+2. Open the downloaded APK and follow the installation prompts.
+3. Allow installation from the download source if prompted.
+
+### Linux
+
+1. Download and extract the TAR.GZ archive.
+2. Launch skyCairn from the extracted directory.
+
+### Web
+
+Open the web application in a supported browser. No installation is required.
 
 ## Demonstration Version
 
-This release is a functional technology demonstration showcasing the application's architecture, invoice rendering engine, user interface, and cross-platform capabilities.
+This release is a functional technology demonstration showcasing the application's architecture, invoice rendering engine, adaptive user interface, and cross-platform capabilities.
 
 The demonstration includes predefined sample businesses, clients, logos, stationery, and payment methods.
 
